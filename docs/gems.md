@@ -2,7 +2,7 @@
 The Ground Equipment Monitoring Service (GEMS) plugin for Caldera provides
 adversary emulation abilities specific to the OMG-GEMS communication protocol.
 
-v1.0.0 released 13 Nov 2026
+v1.0.1 released 13 Dec 2026
 
 ## Overview
 The GEMS plugin provides __9__ abilities specific to the GEMS protocol.
@@ -18,8 +18,7 @@ plugin.
 |[Discovery](#ability-overview-table)|[Collection](#ability-overview-table)|[Impair-Process-Control](#ability-overview-table)|
 |:--|:--|:--|
 |Remote System Discovery|Point & Tag Identification|Modify Parameter|
-| | |Brute Force I/O|
-| | |Unauthorized Command Message|
+| | |Command Message|
 
 ### Ability Overview Table
 The following table lists each plugin ability by their corresponding tactic.
@@ -31,10 +30,10 @@ The following table lists each plugin ability by their corresponding tactic.
 |[GEMS - Get All Parameters](#gems---get-all-parameters)|collection|Point & Tag Identification|T0861|
 |[GEMS - Get Configuration List](#gems---get-configuration-list)|collection|Point & Tag Identification|T0861|
 |[GEMS - Set Parameter](#gems---set-parameter)|impair-process-control|Modify Parameter|T0836|
-|[GEMS - Save Configuration](#gems---save-configuration)|impair-process-control|Unauthorized Command Message|T0855|
+|[GEMS - Save Configuration](#gems---save-configuration)|impair-process-control|Command Message|T1692.001|
 |[GEMS - Load Configuration](#gems---load-configuration)|impair-process-control|Modify Parameter|T0836|
-|[GEMS - Send Directive](#gems---send-directive)|impair-process-control|Unauthorized Command Message|T0855|
-|[GEMS - Send Directive with Arguments](#gems---send-directive-with-arguments)|impair-process-control|Unauthorized Command Message|T0855|
+|[GEMS - Send Directive](#gems---send-directive)|impair-process-control|Command Message|T1692.001|
+|[GEMS - Send Directive with Arguments](#gems---send-directive-with-arguments)|impair-process-control|Command Message|T1692.001|
 
 
 ## Architecture
