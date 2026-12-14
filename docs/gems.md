@@ -18,7 +18,6 @@ plugin.
 |[Discovery](#ability-overview-table)|[Collection](#ability-overview-table)|[Impair-Process-Control](#ability-overview-table)|
 |:--|:--|:--|
 |Remote System Discovery|Point & Tag Identification|Modify Parameter|
-| | |Brute Force I/O|
 | | |Command Message|
 
 ### Ability Overview Table
